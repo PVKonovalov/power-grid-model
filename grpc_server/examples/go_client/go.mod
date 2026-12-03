@@ -4,7 +4,7 @@
 
 module power-grid-model/grpc_client_example
 
-go 1.26.5
+go 1.27
 
 require (
 	google.golang.org/grpc v1.83.2
